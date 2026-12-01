@@ -1,0 +1,291 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>KrushiCrunch | Fresh food, fast delivery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header class="site-header">
+
+        <a class="brand" href="#">
+            <span class="brand-mark">KC</span>
+            KrushiCrunch
+        </a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <button class="cart-button" id="cartToggle">
+            🛒 Cart
+            <span id="cartCount" class="cart-count">0</span>
+        </button>
+
+    </header>
+
+
+    <main>
+
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+
+            <div>
+                <p class="eyebrow">GOOD FOOD, GOOD MOOD</p>
+
+                <h1>
+                    Your favourite food,<br>
+                    <span>delivered fresh.</span>
+                </h1>
+
+                <p class="hero-text">
+                    Discover delicious meals made for every craving.
+                    Choose your favourites and add them to your cart.
+                </p>
+
+                <a class="primary-button" href="#menu">
+                    Explore menu →
+                </a>
+
+                <div class="hero-stats">
+
+                    <div>
+                        <strong>20+</strong>
+                        <small>Food choices</small>
+                    </div>
+
+                    <div>
+                        <strong>4.8★</strong>
+                        <small>Demo rating</small>
+                    </div>
+
+                    <div>
+                        <strong>Fresh</strong>
+                        <small>Made with care</small>
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="hero-art">
+
+                <div class="hero-orbit"></div>
+
+                <img
+                    class="hero-food"
+                    src="images/main.jpg"
+                    alt="Fresh pizza"
+                >
+
+                <div class="floating-note">
+                    🍕
+                    <div>
+                        <b>Chef's special</b>
+                        <small>Made fresh today</small>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Menu Section -->
+        <section class="menu-section section-wrap" id="menu">
+
+            <div class="section-heading">
+
+                <div>
+                    <p class="eyebrow">OUR MENU</p>
+
+                    <h2>
+                        Explore our <span>delicious menu</span>
+                    </h2>
+
+                    <p class="muted">
+                        A little something for every appetite.
+                    </p>
+                </div>
+
+                <label class="search-box">
+                    ⌕
+                    <input
+                        id="searchInput"
+                        type="search"
+                        placeholder="Search food..."
+                        aria-label="Search food"
+                    >
+                </label>
+
+            </div>
+
+
+            <!-- Category Filters -->
+            <div class="filters" id="categoryFilters">
+
+                <button class="filter active" data-category="All">
+                    All items
+                </button>
+
+                <button class="filter" data-category="Pizza">
+                    🍕 Pizza
+                </button>
+
+                <button class="filter" data-category="Burger">
+                    🍔 Burger
+                </button>
+
+                <button class="filter" data-category="Biryani">
+                    🍛 Biryani
+                </button>
+
+                <button class="filter" data-category="Dessert">
+                    🍰 Dessert
+                </button>
+
+                <button class="filter" data-category="Drinks">
+                    🥤 Drinks
+                </button>
+
+            </div>
+
+
+            <!-- Food Cards -->
+            <div class="food-grid" id="foodGrid"></div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="about-section" id="about">
+
+            <div class="section-wrap about-inner">
+
+                <div>
+                    <p class="eyebrow">WHY KRUSHICRUNCH?</p>
+
+                    <h2>
+                        Simple ordering.<br>
+                        <span>Happy eating.</span>
+                    </h2>
+                </div>
+
+
+                <div class="about-points">
+
+                    <p>
+                        <b>🥬 Fresh choices</b><br>
+                        <span>Browse a menu of tasty demo dishes.</span>
+                    </p>
+
+                    <p>
+                        <b>🛒 Easy cart</b><br>
+                        <span>Change quantities and see totals instantly.</span>
+                    </p>
+
+                    <p>
+                        <b>💛 Made for learning</b><br>
+                        <span>
+                            A frontend project built with HTML, CSS and JavaScript.
+                        </span>
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <a class="brand" href="#">
+            <span class="brand-mark">KC</span>
+            KRUSHICRUNCH
+        </a>
+
+        <p>
+            Learning project · Demo ordering only · No real payment
+        </p>
+
+    </footer>
+
+
+    <!-- Cart Overlay -->
+    <div class="overlay" id="overlay"></div>
+
+
+    <!-- Shopping Cart -->
+    <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+
+        <div class="cart-head">
+
+            <div>
+                <p class="eyebrow">YOUR ORDER</p>
+                <h2>Shopping cart</h2>
+            </div>
+
+            <button class="icon-button" id="closeCart">
+                ✕
+            </button>
+
+        </div>
+
+
+        <div class="cart-items" id="cartItems"></div>
+
+
+        <!-- Cart Bill -->
+        <div class="cart-footer">
+
+            <div class="bill-row">
+                <span>Subtotal</span>
+                <b id="subtotal">₹0</b>
+            </div>
+
+            <div class="bill-row">
+                <span>Delivery</span>
+                <b id="delivery">₹0</b>
+            </div>
+
+            <div class="bill-row total">
+                <span>Total</span>
+                <b id="total">₹0</b>
+            </div>
+
+            <button class="primary-button checkout-button" id="checkoutButton">
+                Place demo order →
+            </button>
+
+            <small class="demo-note">
+                Demo only: no payment or real delivery is processed.
+            </small>
+
+        </div>
+
+    </aside>
+
+
+    <!-- Toast Message -->
+    <div class="toast" id="toast" role="status"></div>
+
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
