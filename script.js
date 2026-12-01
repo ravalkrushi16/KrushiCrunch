@@ -63,7 +63,7 @@ const foods = [
         price: 119,
         rating: "4.8",
         desc: "Rich chocolate brownie for a sweet finish.",
-        image: "images/choco_brownie.jpg"
+        image: "images/brow2.jpg"
     },
     
     {
