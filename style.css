@@ -117,7 +117,7 @@ button,input{
     cursor:pointer
 }
 .primary-button:hover{
-    background:var(--cream);
+    background:rgb(186, 125, 160);
 }
 .hero-stats{
     display:flex;
